@@ -1,5 +1,0 @@
-function Checkout(){
-    return(
-        
-    )
-}
